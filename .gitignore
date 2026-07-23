@@ -1,0 +1,118 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Python build
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Testing
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Neo4j
+# =========================
+*.db
+*.dump
+*.backup
+
+# =========================
+# BM25 / Retrieval
+# =========================
+retrieval/bm25_index.pkl
+retrieval/documents.pkl
+retrieval/*.index
+
+# =========================
+# Vector DB
+# =========================
+chroma_db/
+faiss_index/
+*.faiss
+
+# =========================
+# Cache
+# =========================
+.cache/
+
+# =========================
+# Model checkpoints
+# =========================
+checkpoints/
+models/
+weights/
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
+
+# =========================
+# Generated outputs
+# =========================
+outputs/
+results/
+evaluation/
+reports/
+
+# =========================
+# Secrets
+# =========================
+config.local.py
+secrets.json
+credentials.json
+
+# =========================
+# PDF extracted text (optional)
+# =========================
+data_pdf/extracted/
